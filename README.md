@@ -20,7 +20,7 @@ I work at the intersection of **Enterprise Architecture, Generative AI, Agentic 
 
 | Leadership Dimension | Experience |
 |---|---|
-| Technology Leadership | 24+ Years |
+| Technology Leadership | 18+ Years |
 | Global Technology Organization | 300+ Professionals |
 | Technology Portfolio Leadership | $71M |
 | Enterprise AI Transformation | $10M Program |
